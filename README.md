@@ -6,7 +6,7 @@ A reverse-engineered save editor for Ni no Kuni II: Revenant Kingdom.
 
 This tool combines multiple working save-editing systems into one GUI application.
 This tool is still pretty much in a testing phase whilst I get certain items added/fixed. This will currently not allow editing and may not allow Nazcaan Weapons/Equipment.
-
+All functions work as intended. 
 ---
 
 # Features
@@ -84,7 +84,7 @@ Some mutations may corrupt saves.
 
 ## 5. Block Transplant
 
-Copies known inventory/equipment regions from donor saves.
+Copies known inventory/equipment regions from donor saves. Donor save not included at this time, I may do so at a later point.
 
 Supported regions:
 - Stackable block:
