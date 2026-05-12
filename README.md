@@ -5,6 +5,7 @@ An all in one editor for Ni No Kuni 2 on Nintendo Switch.
 A reverse-engineered save editor for Ni no Kuni II: Revenant Kingdom.
 
 This tool combines multiple working save-editing systems into one GUI application.
+This tool is still pretty much in a testing phase whilst I get certain items added/fixed. This will currently not allow editing and may not allow Nazcaan Weapons/Equipment.
 
 ---
 
